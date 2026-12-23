@@ -241,7 +241,7 @@ To Samuel Smith
 [.signed-section-context-open]
 Second Month 2nd, 1820, O. S.
 
-Your account +++_______+++ of towards the close of his day was truly consoling;
+Your account of +++_______+++ towards the close of his day was truly consoling;
 and I trust the retrospect of this period would have a
 tendency to comfort his dear widow in her affliction.
 We feel much for her; but she has a strong tower,
@@ -449,6 +449,11 @@ Believe me your truly affectionate friend,
 
 [.signed-section-signature]
 Daniel Wheeler
+
+--
+
+[.embedded-content-document.letter]
+--
 
 [.letter-heading]
 To Balby Monthly Meeting
@@ -738,9 +743,9 @@ who are disseminating bad principles under the cloak of bringing in Christianity
 they are in many parts of Europe,--they are everywhere.`"
 I told him I had often thought of him,
 and that a petition had been raised in my heart on his account.
-"`Yes;`" he said, `"and I have often thought of you; there has not been one day,
+"`Yes;`" he said, "`and I have often thought of you; there has not been one day,
 not one day, but I have thought of you and of Messrs.
-Allen and Grellet, and always felt myself united to you three in spirit.`'
+Allen and Grellet, and always felt myself united to you three in spirit.`"
 
 Previously to this conversation, we sat down in silence before the Lord;
 and in the course of our sitting,

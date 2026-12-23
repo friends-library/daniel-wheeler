@@ -102,7 +102,7 @@ It has been what the sailors call a fine run;
 yet some of my company have thought it rough enough.
 The supper-table was well attended the evening we left Hull,
 and sailing was talked of with the greatest enthusiasm:
-but a great alteration had taken place by next morning the land was out of sight,
+but a great alteration had taken place by next morning: the land was out of sight,
 the wind had got up, and we found a tumbling sea upon the Dogger Bank.
 But little breakfast was wanted, and at dinnertime,
 I had not one guest to bear me company.
@@ -306,7 +306,7 @@ To Mordecai Casson
 [.signed-section-context-open]
 Third Month 19th, 1819.
 
-I do not know that we have ever had more than 21 degrees of frost by Reaumer`'s scale,
+I do not know that we have ever had more than 21 degrees of frost by Reaumur`'s scale,
 (16° below zero, Faht.)--indeed, but few of the Russians recollect so mild a winter.
 I think we never passed a winter in England with less sickness in the family:
 the merciful Dispenser of all our blessings has indeed
